@@ -16,11 +16,11 @@ func groupAnagrams(strs []string) [][]string {
 		anagrams[key] = append(anagrams[key], s)
 	}
 
-	results := make([][]string, 0, len(anagrams))
+	result := make([][]string, 0, len(anagrams))
 
-	for _, v := range anagrams {
-		results = append(results, v)
+	for _, g := range anagrams {
+		result = append(result, g)
 	}
 
-	return results
+	return result
 }

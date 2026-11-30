@@ -83,6 +83,12 @@
           "noRef": true,
           "solved": true,
           "note": "テスト通過。手順でキーの型と append の受け取りを指摘されて修正。計算量の見積もりは途中"
+        },
+        {
+          "date": "2026-11-30",
+          "minutes": 15,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
@@ -130,6 +136,28 @@
         {
           "date": "2026-11-28",
           "minutes": 7,
+          "noRef": true,
+          "solved": true
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "product-of-array-except-self",
+      "title": "Product Of Array Except Self",
+      "category": "01-arrays-hashing",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2026-11-25",
+          "minutes": 60,
+          "noRef": false,
+          "solved": true,
+          "note": "左右の積に分ける発想は自力。出発点の行と逆ループの開始で詰まった"
+        },
+        {
+          "date": "2026-11-28",
+          "minutes": 21,
           "noRef": true,
           "solved": true
         }
@@ -197,28 +225,6 @@
           "noRef": true,
           "solved": true,
           "note": "手順を2回直してから一発で通過。逆向きループの長さと開始が3回目"
-        }
-      ]
-    },
-    {
-      "id": 238,
-      "slug": "product-of-array-except-self",
-      "title": "Product Of Array Except Self",
-      "category": "01-arrays-hashing",
-      "difficulty": "Medium",
-      "attempts": [
-        {
-          "date": "2026-11-25",
-          "minutes": 60,
-          "noRef": false,
-          "solved": true,
-          "note": "左右の積に分ける発想は自力。出発点の行と逆ループの開始で詰まった"
-        },
-        {
-          "date": "2026-11-28",
-          "minutes": 21,
-          "noRef": true,
-          "solved": true
         }
       ]
     }
