@@ -44,6 +44,22 @@
       ]
     },
     {
+      "id": 36,
+      "slug": "valid-sudoku",
+      "title": "Valid Sudoku",
+      "category": "01-arrays-hashing",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2026-11-30",
+          "minutes": 40,
+          "noRef": false,
+          "solved": true,
+          "note": "新規。発想は自力、ループ段数とbyte変換は誘導あり。長さの指摘1点のみ"
+        }
+      ]
+    },
+    {
       "id": 49,
       "slug": "group-anagrams",
       "title": "Group Anagrams",
