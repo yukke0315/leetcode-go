@@ -5,11 +5,11 @@ package solution
 //
 // 計算量: O(n) time / O(n) space
 func isAnagram(s string, t string) bool {
+	cnt := make(map[rune]int, 26)
+
 	if len(s) != len(t) {
 		return false
 	}
-
-	cnt := make(map[rune]int, 26)
 
 	for _, c := range s {
 		cnt[c]++
@@ -22,5 +22,6 @@ func isAnagram(s string, t string) bool {
 			return false
 		}
 	}
+
 	return true
 }
