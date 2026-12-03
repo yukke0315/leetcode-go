@@ -56,6 +56,12 @@
           "noRef": false,
           "solved": true,
           "note": "新規。発想は自力、ループ段数とbyte変換は誘導あり。長さの指摘1点のみ"
+        },
+        {
+          "date": "2026-12-03",
+          "minutes": 22,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
