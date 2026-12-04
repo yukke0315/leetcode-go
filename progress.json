@@ -235,6 +235,22 @@
       ]
     },
     {
+      "id": 271,
+      "slug": "encode-and-decode-strings",
+      "title": "Encode And Decode Strings",
+      "category": "01-arrays-hashing",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2026-12-04",
+          "minutes": 93,
+          "noRef": true,
+          "solved": true,
+          "note": "ヒント1(観察)まで"
+        }
+      ]
+    },
+    {
       "id": 347,
       "slug": "top-k-frequent-elements",
       "title": "Top K Frequent Elements",
