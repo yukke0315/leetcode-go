@@ -7,8 +7,8 @@ package solution
 func productExceptSelf(nums []int) []int {
 	answer := make([]int, len(nums))
 	left := make([]int, len(nums))
-	right := make([]int, len(nums))
 	left[0] = 1
+	right := make([]int, len(nums))
 	right[len(nums)-1] = 1
 
 	for i := 1; i < len(nums); i++ {
@@ -22,6 +22,5 @@ func productExceptSelf(nums []int) []int {
 	for i := range nums {
 		answer[i] = left[i] * right[i]
 	}
-
 	return answer
 }
