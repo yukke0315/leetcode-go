@@ -115,6 +115,21 @@
       ]
     },
     {
+      "id": 128,
+      "slug": "longest-consecutive-sequence",
+      "title": "Longest Consecutive Sequence",
+      "category": "01-arrays-hashing",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2026-12-09",
+          "minutes": 37,
+          "noRef": true,
+          "solved": true
+        }
+      ]
+    },
+    {
       "id": 217,
       "slug": "contains-duplicate",
       "title": "Contains Duplicate",
