@@ -274,6 +274,13 @@
           "noRef": true,
           "solved": true,
           "note": "ヒント1(観察)まで"
+        },
+        {
+          "date": "2026-12-11",
+          "minutes": 25,
+          "noRef": false,
+          "solved": true,
+          "note": "Builder/Itoa/Atoi を思い出せず教わった"
         }
       ]
     },
