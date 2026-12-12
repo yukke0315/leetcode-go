@@ -311,6 +311,14 @@
           "solved": true
         }
       ]
+    },
+    {
+      "id": 125,
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "category": "02-two-pointers",
+      "difficulty": "Easy",
+      "attempts": null
     }
   ]
 }
