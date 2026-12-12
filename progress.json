@@ -318,7 +318,15 @@
       "title": "Valid Palindrome",
       "category": "02-two-pointers",
       "difficulty": "Easy",
-      "attempts": null
+      "attempts": [
+        {
+          "date": "2026-12-12",
+          "minutes": 20,
+          "noRef": false,
+          "solved": true,
+          "note": "記号の除き方（入れるときに選ぶ）と unicode の関数を教わった"
+        }
+      ]
     }
   ]
 }
