@@ -33,8 +33,9 @@ func (codec *Codec) Decode(strs string) []string {
 			j++
 		}
 		length, _ := strconv.Atoi(strs[i:j])
-		decoded = append(decoded, strs[j+1:j+length+1])
-		i = j + length + 1
+		end := j + length + 1
+		decoded = append(decoded, strs[j+1:end])
+		i = end
 	}
 	return decoded
 }

@@ -281,6 +281,12 @@
           "noRef": false,
           "solved": true,
           "note": "Builder/Itoa/Atoi を思い出せず教わった"
+        },
+        {
+          "date": "2026-12-16",
+          "minutes": 29,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
