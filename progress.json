@@ -331,6 +331,12 @@
           "noRef": false,
           "solved": true,
           "note": "記号の除き方（入れるときに選ぶ）と unicode の関数を教わった"
+        },
+        {
+          "date": "2026-12-16",
+          "minutes": 10,
+          "noRef": true,
+          "solved": true
         }
       ]
     }

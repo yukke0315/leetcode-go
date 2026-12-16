@@ -13,7 +13,6 @@ func isPalindrome(s string) bool {
 			ad = append(ad, unicode.ToLower(r))
 		}
 	}
-
 	for i := 0; i < len(ad)/2; i++ {
 		if ad[i] != ad[len(ad)-i-1] {
 			return false
