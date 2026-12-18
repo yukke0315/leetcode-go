@@ -6,6 +6,7 @@ package solution
 // 計算量: O(n) time / O(n) space
 func longestConsecutive(nums []int) int {
 	seen := make(map[int]bool)
+
 	for _, n := range nums {
 		seen[n] = true
 	}
@@ -22,7 +23,6 @@ func longestConsecutive(nums []int) int {
 			length++
 			x++
 		}
-
 		best = max(best, length)
 	}
 	return best
