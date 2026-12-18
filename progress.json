@@ -40,6 +40,12 @@
           "noRef": true,
           "solved": true,
           "note": "手順で return に seen[n] を書いたのを直して通過"
+        },
+        {
+          "date": "2026-12-18",
+          "minutes": 8,
+          "noRef": true,
+          "solved": true
         }
       ]
     },

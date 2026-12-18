@@ -5,16 +5,14 @@ package solution
 //
 // 計算量: O(n) time / O(n) space
 func twoSum(nums []int, target int) []int {
-	seen := make(map[int]int, len(nums))
+	seen := make(map[int]int)
 
 	for i, n := range nums {
 		gap := target - n
 		if j, ok := seen[gap]; ok {
 			return []int{i, j}
 		}
-
 		seen[n] = i
 	}
-
 	return nil
 }
