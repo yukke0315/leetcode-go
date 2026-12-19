@@ -5,7 +5,7 @@ package solution
 //
 // 計算量: O(n) time / O(n) space
 func containsDuplicate(nums []int) bool {
-	seen := make(map[int]bool, len(nums))
+	seen := make(map[int]bool)
 
 	for _, n := range nums {
 		if seen[n] {
@@ -14,6 +14,5 @@ func containsDuplicate(nums []int) bool {
 
 		seen[n] = true
 	}
-
 	return false
 }

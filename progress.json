@@ -193,6 +193,12 @@
           "minutes": 7,
           "noRef": true,
           "solved": true
+        },
+        {
+          "date": "2026-12-19",
+          "minutes": 3,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
@@ -351,6 +357,14 @@
           "solved": true
         }
       ]
+    },
+    {
+      "id": 167,
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "category": "02-two-pointers",
+      "difficulty": "Medium",
+      "attempts": null
     }
   ]
 }
