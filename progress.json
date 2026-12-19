@@ -364,7 +364,15 @@
       "title": "Two Sum II - Input Array Is Sorted",
       "category": "02-two-pointers",
       "difficulty": "Medium",
-      "attempts": null
+      "attempts": [
+        {
+          "date": "2026-12-19",
+          "minutes": 28,
+          "noRef": false,
+          "solved": true,
+          "note": "二分探索で解いた。ヒントは段階3まで"
+        }
+      ]
     }
   ]
 }
