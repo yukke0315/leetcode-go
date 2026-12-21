@@ -3,25 +3,26 @@ package solution
 // 242. Valid Anagram (Easy)
 // https://leetcode.com/problems/valid-anagram/
 //
-// 計算量: O(n) time / O(n) space
+// 計算量: O(n) time / O(1) space
 func isAnagram(s string, t string) bool {
-	cnt := make(map[rune]int, 26)
-
 	if len(s) != len(t) {
 		return false
 	}
 
-	for _, c := range s {
-		cnt[c]++
+	cnt := make(map[rune]int, 26)
+
+	for _, r := range s {
+		cnt[r]++
 	}
 
-	for _, c := range t {
-		cnt[c]--
+	for _, r := range t {
+		cnt[r]--
+	}
 
-		if cnt[c] < 0 {
+	for _, c := range cnt {
+		if c != 0 {
 			return false
 		}
 	}
-
 	return true
 }
