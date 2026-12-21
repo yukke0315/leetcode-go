@@ -7,20 +7,19 @@ package solution
 import "slices"
 
 func groupAnagrams(strs []string) [][]string {
-	anagrams := make(map[string][]string)
+	alp := make(map[string][]string)
 
 	for _, s := range strs {
 		b := []byte(s)
 		slices.Sort(b)
 		key := string(b)
-		anagrams[key] = append(anagrams[key], s)
+		alp[key] = append(alp[key], s)
 	}
 
-	result := make([][]string, 0, len(anagrams))
+	result := make([][]string, 0, len(alp))
 
-	for _, g := range anagrams {
+	for _, g := range alp {
 		result = append(result, g)
 	}
-
 	return result
 }

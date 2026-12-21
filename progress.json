@@ -123,6 +123,12 @@
           "minutes": 15,
           "noRef": true,
           "solved": true
+        },
+        {
+          "date": "2026-12-21",
+          "minutes": 17,
+          "noRef": true,
+          "solved": true
         }
       ]
     },

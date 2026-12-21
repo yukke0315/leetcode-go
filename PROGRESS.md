@@ -1,12 +1,12 @@
 # 進捗
 
-更新日: 2026-12-19
+更新日: 2026-12-21
 
 | # | 問題 | 難易度 | 挑戦 | 連続ノーカンニング | 次回 |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](neetcode150/01-arrays-hashing/0001-two-sum) | Easy | 6 | 3 | 定着 |
 | 36 | [Valid Sudoku](neetcode150/01-arrays-hashing/0036-valid-sudoku) | Medium | 3 | 2 | 2027-01-01 |
-| 49 | [Group Anagrams](neetcode150/01-arrays-hashing/0049-group-anagrams) | Medium | 6 | 2 | 2026-12-21 |
+| 49 | [Group Anagrams](neetcode150/01-arrays-hashing/0049-group-anagrams) | Medium | 7 | 3 | 定着 |
 | 128 | [Longest Consecutive Sequence](neetcode150/01-arrays-hashing/0128-longest-consecutive-sequence) | Medium | 2 | 2 | 2027-01-08 |
 | 217 | [Contains Duplicate](neetcode150/01-arrays-hashing/0217-contains-duplicate) | Easy | 7 | 3 | 定着 |
 | 238 | [Product Of Array Except Self](neetcode150/01-arrays-hashing/0238-product-of-array-except-self) | Medium | 3 | 2 | 2026-12-28 |
