@@ -1,6 +1,6 @@
 # 進捗
 
-更新日: 2026-12-21
+更新日: 2026-12-22
 
 | # | 問題 | 難易度 | 挑戦 | 連続ノーカンニング | 次回 |
 |---|---|---|---|---|---|
@@ -14,4 +14,4 @@
 | 271 | [Encode And Decode Strings](neetcode150/01-arrays-hashing/0271-encode-and-decode-strings) | Medium | 3 | 1 | 2026-12-23 |
 | 347 | [Top K Frequent Elements](neetcode150/01-arrays-hashing/0347-top-k-frequent-elements) | Medium | 3 | 2 | 2026-12-28 |
 | 125 | [Valid Palindrome](neetcode150/02-two-pointers/0125-valid-palindrome) | Easy | 2 | 1 | 2026-12-23 |
-| 167 | [Two Sum II - Input Array Is Sorted](neetcode150/02-two-pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | 1 | 0 | 2026-12-22 |
+| 167 | [Two Sum II - Input Array Is Sorted](neetcode150/02-two-pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | 2 | 1 | 2026-12-29 |
