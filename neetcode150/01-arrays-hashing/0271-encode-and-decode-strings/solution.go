@@ -14,18 +14,18 @@ type Codec struct{}
 
 // Encodes a list of strings to a single string.
 func (codec *Codec) Encode(strs []string) string {
-	var encoded strings.Builder
+	var result strings.Builder
 	for _, s := range strs {
-		encoded.WriteString(strconv.Itoa(len(s)))
-		encoded.WriteString("#")
-		encoded.WriteString(s)
+		result.WriteString(strconv.Itoa(len(s)))
+		result.WriteByte('#')
+		result.WriteString(s)
 	}
-	return encoded.String()
+	return result.String()
 }
 
 // Decodes a single string to a list of strings.
 func (codec *Codec) Decode(strs string) []string {
-	decoded := []string{}
+	var result []string
 	i := 0
 	for i < len(strs) {
 		j := i
@@ -33,9 +33,8 @@ func (codec *Codec) Decode(strs string) []string {
 			j++
 		}
 		length, _ := strconv.Atoi(strs[i:j])
-		end := j + length + 1
-		decoded = append(decoded, strs[j+1:end])
-		i = end
+		result = append(result, strs[j+1:j+1+length])
+		i = j + 1 + length
 	}
-	return decoded
+	return result
 }
