@@ -355,6 +355,22 @@
       ]
     },
     {
+      "id": 15,
+      "slug": "3sum",
+      "title": "3Sum",
+      "category": "02-two-pointers",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2026-12-25",
+          "minutes": 50,
+          "noRef": false,
+          "solved": true,
+          "note": "ナイーブ→ソートで重複除去→二分探索。ヒントあり"
+        }
+      ]
+    },
+    {
       "id": 125,
       "slug": "valid-palindrome",
       "title": "Valid Palindrome",
