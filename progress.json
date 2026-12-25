@@ -373,6 +373,12 @@
           "minutes": 10,
           "noRef": true,
           "solved": true
+        },
+        {
+          "date": "2026-12-25",
+          "minutes": 7,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
