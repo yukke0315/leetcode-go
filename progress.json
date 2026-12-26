@@ -355,6 +355,22 @@
       ]
     },
     {
+      "id": 11,
+      "slug": "container-with-most-water",
+      "title": "Container With Most Water",
+      "category": "02-two-pointers",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2026-12-26",
+          "minutes": 35,
+          "noRef": false,
+          "solved": true,
+          "note": "全探索は自力。低いほうを捨ててよい理由は誘導あり"
+        }
+      ]
+    },
+    {
       "id": 15,
       "slug": "3sum",
       "title": "3Sum",

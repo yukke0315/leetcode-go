@@ -1,6 +1,6 @@
 # 進捗
 
-更新日: 2026-12-25
+更新日: 2026-12-26
 
 | # | 問題 | 難易度 | 挑戦 | 連続ノーカンニング | 次回 |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | 242 | [Valid Anagram](neetcode150/01-arrays-hashing/0242-valid-anagram) | Easy | 7 | 3 | 定着 |
 | 271 | [Encode And Decode Strings](neetcode150/01-arrays-hashing/0271-encode-and-decode-strings) | Medium | 4 | 2 | 2027-01-13 |
 | 347 | [Top K Frequent Elements](neetcode150/01-arrays-hashing/0347-top-k-frequent-elements) | Medium | 3 | 2 | 2026-12-28 |
+| 11 | [Container With Most Water](neetcode150/02-two-pointers/0011-container-with-most-water) | Medium | 1 | 0 | 2026-12-29 |
 | 15 | [3Sum](neetcode150/02-two-pointers/0015-3sum) | Medium | 1 | 0 | 2026-12-28 |
 | 125 | [Valid Palindrome](neetcode150/02-two-pointers/0125-valid-palindrome) | Easy | 3 | 2 | 2027-01-15 |
 | 167 | [Two Sum II - Input Array Is Sorted](neetcode150/02-two-pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | 2 | 1 | 2026-12-29 |
