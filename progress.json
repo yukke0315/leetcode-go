@@ -387,6 +387,22 @@
       ]
     },
     {
+      "id": 42,
+      "slug": "trapping-rain-water",
+      "title": "Trapping Rain Water",
+      "category": "02-two-pointers",
+      "difficulty": "Hard",
+      "attempts": [
+        {
+          "date": "2026-12-26",
+          "minutes": 42,
+          "noRef": true,
+          "solved": true,
+          "note": "差分だけ足す形は自力。動かしたあとの left \u003c right の確認が抜けた"
+        }
+      ]
+    },
+    {
       "id": 125,
       "slug": "valid-palindrome",
       "title": "Valid Palindrome",
