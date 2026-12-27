@@ -451,6 +451,21 @@
           "solved": true
         }
       ]
+    },
+    {
+      "id": 121,
+      "slug": "best-time-to-buy-and-sell-stock",
+      "title": "Best Time to Buy and Sell Stock",
+      "category": "03-sliding-window",
+      "difficulty": "Easy",
+      "attempts": [
+        {
+          "date": "2026-12-27",
+          "minutes": 18,
+          "noRef": true,
+          "solved": true
+        }
+      ]
     }
   ]
 }

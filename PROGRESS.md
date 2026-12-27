@@ -1,6 +1,6 @@
 # 進捗
 
-更新日: 2026-12-26
+更新日: 2026-12-27
 
 | # | 問題 | 難易度 | 挑戦 | 連続ノーカンニング | 次回 |
 |---|---|---|---|---|---|
@@ -18,3 +18,4 @@
 | 42 | [Trapping Rain Water](neetcode150/02-two-pointers/0042-trapping-rain-water) | Hard | 1 | 1 | 2027-01-02 |
 | 125 | [Valid Palindrome](neetcode150/02-two-pointers/0125-valid-palindrome) | Easy | 3 | 2 | 2027-01-15 |
 | 167 | [Two Sum II - Input Array Is Sorted](neetcode150/02-two-pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | 2 | 1 | 2026-12-29 |
+| 121 | [Best Time to Buy and Sell Stock](neetcode150/03-sliding-window/0121-best-time-to-buy-and-sell-stock) | Easy | 1 | 1 | 2027-01-03 |
