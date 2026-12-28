@@ -9,7 +9,7 @@
 | 49 | [Group Anagrams](neetcode150/01-arrays-hashing/0049-group-anagrams) | Medium | 7 | 3 | 定着 |
 | 128 | [Longest Consecutive Sequence](neetcode150/01-arrays-hashing/0128-longest-consecutive-sequence) | Medium | 2 | 2 | 2027-01-08 |
 | 217 | [Contains Duplicate](neetcode150/01-arrays-hashing/0217-contains-duplicate) | Easy | 7 | 3 | 定着 |
-| 238 | [Product Of Array Except Self](neetcode150/01-arrays-hashing/0238-product-of-array-except-self) | Medium | 3 | 2 | 2026-12-28 |
+| 238 | [Product Of Array Except Self](neetcode150/01-arrays-hashing/0238-product-of-array-except-self) | Medium | 4 | 3 | 定着 |
 | 242 | [Valid Anagram](neetcode150/01-arrays-hashing/0242-valid-anagram) | Easy | 7 | 3 | 定着 |
 | 271 | [Encode And Decode Strings](neetcode150/01-arrays-hashing/0271-encode-and-decode-strings) | Medium | 4 | 2 | 2027-01-13 |
 | 347 | [Top K Frequent Elements](neetcode150/01-arrays-hashing/0347-top-k-frequent-elements) | Medium | 3 | 2 | 2026-12-28 |

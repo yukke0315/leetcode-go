@@ -233,6 +233,13 @@
           "minutes": 14,
           "noRef": true,
           "solved": true
+        },
+        {
+          "date": "2026-12-28",
+          "minutes": 13,
+          "noRef": true,
+          "solved": true,
+          "note": "手順で right の出発点を len(nums) にした（2回目）"
         }
       ]
     },
