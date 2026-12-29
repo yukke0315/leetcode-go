@@ -396,6 +396,12 @@
           "noRef": false,
           "solved": true,
           "note": "ナイーブ→ソートで重複除去→二分探索。ヒントあり"
+        },
+        {
+          "date": "2026-12-29",
+          "minutes": 27,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
