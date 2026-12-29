@@ -380,6 +380,12 @@
           "noRef": false,
           "solved": true,
           "note": "全探索は自力。低いほうを捨ててよい理由は誘導あり"
+        },
+        {
+          "date": "2026-12-29",
+          "minutes": 13,
+          "noRef": true,
+          "solved": true
         }
       ]
     },
