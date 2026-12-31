@@ -3,20 +3,19 @@ package solution
 // 3. Longest Substring Without Repeating Characters (Medium)
 // https://leetcode.com/problems/longest-substring-without-repeating-characters/
 //
-// 計算量: O(n) time / O(n) space
+// 計算量: O(n) time / O(1) space
 func lengthOfLongestSubstring(s string) int {
-	result := 0
-	left := 0
 	seen := make(map[rune]bool)
-	chars := []rune(s)
+	left := 0
+	result := 0
 
-	for right, r := range chars {
+	for right, r := range s {
 		for seen[r] {
-			delete(seen, chars[left])
+			seen[rune(s[left])] = false
 			left++
 		}
-		seen[r] = true
 		result = max(result, right-left+1)
+		seen[r] = true
 	}
 	return result
 }

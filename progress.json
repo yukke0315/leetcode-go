@@ -496,6 +496,13 @@
           "noRef": false,
           "solved": true,
           "note": "delete を忘れていた"
+        },
+        {
+          "date": "2026-12-31",
+          "minutes": 18,
+          "noRef": false,
+          "solved": true,
+          "note": "ヒント1あり。内側のループで left++ を忘れた"
         }
       ]
     },
