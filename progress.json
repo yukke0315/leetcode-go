@@ -74,6 +74,13 @@
           "minutes": 15,
           "noRef": true,
           "solved": true
+        },
+        {
+          "date": "2027-01-01",
+          "minutes": 12,
+          "noRef": true,
+          "solved": true,
+          "note": "空きマスを飛ばす行が抜けて panic。手順を書かずに始めた"
         }
       ]
     },
