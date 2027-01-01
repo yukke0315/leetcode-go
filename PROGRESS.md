@@ -20,3 +20,4 @@
 | 167 | [Two Sum II - Input Array Is Sorted](neetcode150/02-two-pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | 3 | 2 | 2027-01-19 |
 | 3 | [Longest Substring Without Repeating Characters](neetcode150/03-sliding-window/0003-longest-substring-without-repeating-characters) | Medium | 2 | 0 | 2027-01-03 |
 | 121 | [Best Time to Buy and Sell Stock](neetcode150/03-sliding-window/0121-best-time-to-buy-and-sell-stock) | Easy | 1 | 1 | 2027-01-03 |
+| 424 | [Longest Repeating Character Replacement](neetcode150/03-sliding-window/0424-longest-repeating-character-replacement) | Medium | 1 | 0 | 2027-01-04 |

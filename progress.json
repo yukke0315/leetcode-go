@@ -527,6 +527,22 @@
           "solved": true
         }
       ]
+    },
+    {
+      "id": 424,
+      "slug": "longest-repeating-character-replacement",
+      "title": "Longest Repeating Character Replacement",
+      "category": "03-sliding-window",
+      "difficulty": "Medium",
+      "attempts": [
+        {
+          "date": "2027-01-01",
+          "minutes": 70,
+          "noRef": false,
+          "solved": true,
+          "note": "ヒント1と手順の誘導あり。ループ内で長さの更新が抜けた"
+        }
+      ]
     }
   ]
 }
